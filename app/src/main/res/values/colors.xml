@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0B0E14</color>
+    <color name="surface_slate">#151A24</color>
+    <color name="surface_slate_pressed">#1E2636</color>
+    <color name="surface_chip">#1D2433</color>
+    <color name="surface_ampm_badge">#222B3A</color>
+    <color name="surface_weather_tile">#111620</color>
+    <color name="surface_input">#0F131B</color>
+    <color name="border_subtle">#252D3D</color>
+    <color name="border_badge">#2E384D</color>
+    <color name="border_tile">#232B3A</color>
+    <color name="border_highlight">#3B4861</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_silver_pill">#CBD5E1</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="accent_emerald_light">#34D399</color>
+    <color name="accent_emerald_border">#6610B981</color>
+    <color name="accent_emerald_bg">#3310B981</color>
+
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="accent_cyan_bright">#5CE1E6</color>
+    <color name="accent_cyan_border">#6638BDF8</color>
+    <color name="accent_cyan_bg">#3338BDF8</color>
+
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_light">#FBBF24</color>
+    <color name="accent_amber_glow">#26F59E0B</color>
+
+    <color name="status_amber">#F59E0B</color>
+    <color name="ripple_cyan">#2B38BDF8</color>
+    <color name="ripple_emerald">#2B10B981</color>
+    <color name="ripple_amber">#33F59E0B</color>
+</resources>

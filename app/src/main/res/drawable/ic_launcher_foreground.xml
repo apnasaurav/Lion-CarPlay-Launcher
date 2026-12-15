@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist geometric lion crest -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#F59E0B"
+        android:pathData="M54,23 L78,36 L82,58 L69,80 L54,86 L39,80 L26,58 L30,36 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,27 L73,38 L76,56 L66,74 L54,80 L42,74 L32,56 L35,38 Z" />
+    <path
+        android:fillColor="#151A24"
+        android:pathData="M54,37 L65,44 L64,61 L54,70 L44,61 L43,44 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M43,44 L54,37 L65,44 L54,48 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M46,51 L51,53 L47,55 Z M62,51 L57,53 L61,55 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M51,60 L57,60 L54,64 Z" />
+</vector>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Vinyl disc base -->
+    <path android:pathData="M24,24m-23,0a23,23 0,1 1,46 0a23,23 0,1 1,-46 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="42"
+                android:endY="42"
+                android:startX="6"
+                android:startY="6"
+                android:type="linear">
+                <item android:color="#2E3748" android:offset="0.0" />
+                <item android:color="#0F141D" android:offset="0.5" />
+                <item android:color="#262F40" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Outer vinyl rim & concentric grooves -->
+    <path
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"
+        android:strokeColor="#475569"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M24,24m-17,0a17,17 0,1 1,34 0a17,17 0,1 1,-34 0"
+        android:strokeAlpha="0.45"
+        android:strokeColor="#64748B"
+        android:strokeWidth="0.7" />
+    <path
+        android:pathData="M24,24m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"
+        android:strokeAlpha="0.35"
+        android:strokeColor="#64748B"
+        android:strokeWidth="0.7" />
+    <!-- Synthwave center label -->
+    <path android:pathData="M24,24m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="31"
+                android:endY="31"
+                android:startX="17"
+                android:startY="17"
+                android:type="linear">
+                <item android:color="#A855F7" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Metallic spindle hole -->
+    <path
+        android:fillColor="#0B0E14"
+        android:pathData="M24,24m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>
